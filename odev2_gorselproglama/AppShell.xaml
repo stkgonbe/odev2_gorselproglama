@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="odev2_gorselproglama.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:odev2_gorselproglama"
+    Title="odev2_gorselproglama">
+
+    <ShellContent
+        Title="Anasayfa"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+    <ShellContent
+     Title="Kredi Hesaplama"
+     ContentTemplate="{DataTemplate local:Kredi_Hesaplama}"
+     Route="Kredi_Hesaplama" />
+    <ShellContent
+    Title="VKI Hesaplama"
+    ContentTemplate="{DataTemplate local:Vkindeksi}"
+    Route="Vkindeksi" />
+    <ShellContent
+   Title="Renk Seçici"
+   ContentTemplate="{DataTemplate local:RenkSecici}"
+   Route="RenkSecici" />
+
+</Shell>

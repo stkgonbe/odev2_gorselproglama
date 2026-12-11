@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="odev2_gorselproglama.RenkSecici"
+             Title="RenkSecici">
+    <ScrollView>
+
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+        <Label Text="RGB Renk Seçici"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+ 
+        <Label Text="Kırmızı (Red)" FontSize="18"/>
+
+        <Slider x:Name="RedSlider"
+                Minimum="0"
+                Maximum="255"
+                Value="128"
+                            ThumbColor="Purple"
+        MinimumTrackColor="Pink"
+MaximumTrackColor="Azure"
+                ValueChanged="Renk_Degisti"/>
+
+        <Label x:Name="RedLabel"
+               Text="Kırmızı: 128"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Yeşil (Green)" FontSize="18"/>
+
+        <Slider x:Name="GreenSlider"
+                Minimum="0"
+                Maximum="255"
+                            ThumbColor="Purple"
+MinimumTrackColor="Pink"
+MaximumTrackColor="Azure"
+                Value="128"
+                ValueChanged="Renk_Degisti"/>
+
+        <Label x:Name="GreenLabel"
+               Text="Yeşil: 128"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Mavi (Blue)" FontSize="18"/>
+
+        <Slider x:Name="BlueSlider"
+                Minimum="0"
+                Maximum="255"
+                            ThumbColor="Purple"
+MinimumTrackColor="Pink"
+MaximumTrackColor="Azure"
+                Value="128"
+                ValueChanged="Renk_Degisti"/>
+
+        <Label x:Name="BlueLabel"
+               Text="Mavi: 128"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Oluşturulan Renk Kodu:"
+               FontSize="18"
+               HorizontalOptions="Center"/>
+
+        <Label x:Name="RenkKoduLabel"
+               Text="#808080"
+               FontSize="25"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+        <Button Text="Kopyala"
+                Clicked="Kopyala_Clicked"
+                BackgroundColor="Pink"/>
+
+        <Button Text="Rastgele Renk"
+                Clicked="Rastgele_Clicked"
+                BackgroundColor="Pink"/>
+
+    </VerticalStackLayout>
+        </ScrollView>
+</ContentPage>
